@@ -1,0 +1,15 @@
+# Datasets
+NEU-DET/
+defect_data/
+
+# Model weights
+*.pth
+*.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
